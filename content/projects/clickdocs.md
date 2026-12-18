@@ -3,6 +3,7 @@ Date: 2026-05-01
 Tags: python, django, tailwind, fly.io
 Summary: A freemium web tool that exports ClickUp workspace docs as portable markdown files. Python library + CLI at the core, Django web UI on top, deployed on Fly.io.
 Featured: true
+Repo: https://github.com/picklecillo/clickup-docs-export
 Demo: https://clickdocs.xyz
 
 ## The problem
